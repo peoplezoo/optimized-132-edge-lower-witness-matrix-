@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Witness",
+      "hasCanvas": false,
+      "bodyTextLen": 2234,
+      "bodyTextHash": "44c7814201bd7b27b5b9e554ed5b13caeaadf44ccf2f2917ea5b3366a6f6db64",
+      "bodyTextPrefix": "Witness EXTREMAL LAB CAMPAIGN VERIFIER NO-THREE NOTEBOOK LIVE CA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Witness",
+      "hasCanvas": false,
+      "bodyTextLen": 2221,
+      "bodyTextHash": "afa7c00569af1ed18811fd1a630e0a50f6ad405379736e12bcaeca45a83d87e2",
+      "bodyTextPrefix": "Witness CAMPAIGN VERIFIER NO-THREE NOTEBOOK LIVE CAMPAIGN · ONE-",
+      "horizontalOverflow": true,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

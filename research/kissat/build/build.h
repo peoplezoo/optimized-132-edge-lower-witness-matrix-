@@ -1,0 +1,5 @@
+#define VERSION "4.0.4"
+#define COMPILER "gcc (Debian 12.2.0-14+deb12u1) 12.2.0 -W -Wall -O3 -DNDEBUG"
+#define ID "8af8e56f174b778aef3aa45af9f739b2a5f492c2"
+#define BUILD "Tue Sep 1 03:00:41 UTC 2026 Linux hds-wmfo1p1ao2m4 6.12.8+ x86_64"
+#define DIR "/workspace/research/kissat/build"
